@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جارٍ الفحص...</title>
+
+<style>
+body{
+    margin:0;
+    background:#000;
+    color:#00ff00;
+    font-family:monospace;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+#box{
+    max-width:90%;
+}
+
+.code{
+    font-size:18px;
+    animation:blink .1s infinite;
+}
+
+@keyframes blink{
+50%{opacity:.5;}
+}
+</style>
+</head>
+<body>
+
+<div id="box">
+<h2>جارٍ فحص النظام...</h2>
+<p class="code">
+010101101001<br>
+ACCESSING...<br>
+LOADING...<br>
+██████████
+</p>
+</div>
+
+<script>
+setTimeout(()=>{
+document.getElementById("box").innerHTML=`
+<h1 style="color:#ff3333;"> هكر!</h1>
+<h2 style="color:white;">هكر تم تهكيرك.</h2>
+<p style="color:#00ff00;">    تم تهكيرك!!! </p>
+`;
+},3000);
+</script>
+
+</body>
+</html>
